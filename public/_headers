@@ -1,0 +1,26 @@
+# Cloudflare Pages reads this file from the root of the published output
+# directory (copied here from /public during `next build`) and applies the
+# rules to every response it serves for this site.
+
+# Next.js content-hashes everything under /_next/static/, so it's safe to
+# cache those files forever -- a new build produces new filenames.
+/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/favicon.ico
+  Cache-Control: public, max-age=86400
+
+/icon.svg
+  Cache-Control: public, max-age=86400
+
+/og-image.png
+  Cache-Control: public, max-age=86400
+
+# Baseline security headers applied site-wide. These are the headers Lighthouse's
+# "Best Practices" audit checks for, and are good practice for a static site
+# with no server-side session/auth surface to protect.
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()

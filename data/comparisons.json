@@ -1,0 +1,122 @@
+{
+  "_schema": "Comparison records. Numeric/factual claims defer to the certifications.json record for each certSlug (dataStatus flags there govern verification status); text fields here are qualitative editorial guidance, not invented figures.",
+  "comparisons": [
+    {
+      "slug": "cfa-vs-frm",
+      "title": "CFA vs FRM",
+      "certSlugs": ["cfa", "frm"],
+      "summary": "CFA is broad investment-management training across equity, fixed income, and portfolio construction. FRM is narrower and deeper on market, credit, and operational risk.",
+      "recommendationNotes": "Candidates aiming at buy-side portfolio or research roles typically favor CFA; candidates aiming at risk, treasury, or regulatory roles typically favor FRM. Some finance professionals hold both.",
+      "audienceRecommendations": [
+        { "audience": "Students", "recommendation": "CFA gives broader exposure to investment topics and is the more common starting point if you're undecided between research and risk." },
+        { "audience": "Career switchers", "recommendation": "FRM's two-part structure is faster to complete, which can matter if you're switching in later and want to signal competence quickly." },
+        { "audience": "Investment banking", "recommendation": "Neither is required, but CFA's broader curriculum aligns more closely with valuation and research work than FRM's risk focus." },
+        { "audience": "Equity research", "recommendation": "CFA is the stronger fit — its curriculum is built around exactly this kind of security analysis." },
+        { "audience": "Risk management", "recommendation": "FRM is purpose-built for this path and is the more direct signal to risk-function hiring managers." },
+        { "audience": "Corporate finance", "recommendation": "Neither is a perfect fit; CFA's broader scope is slightly more transferable, but FMVA may be more directly relevant for pure modeling roles." },
+        { "audience": "Accounting", "recommendation": "Neither credential is accounting-focused — see the CPA vs ACCA comparison instead." }
+      ],
+      "difficultyComparisonNotes": "CFA is generally considered the longer, broader challenge across three sequential levels, with material spanning far beyond risk. FRM is more concentrated — two parts instead of three — but Part I in particular can be demanding for candidates without a strong quantitative background. Neither difficulty ranking is official; both are widely regarded as rigorous professional exams.",
+      "studyCommitmentNotes": "CFA candidates typically budget multiple years to complete all three levels; FRM candidates typically complete both parts within one to two years. If time-to-completion is a primary constraint, FRM's shorter structure is the more direct answer.",
+      "keyDifferences": [
+        "CFA has three exam levels; FRM has two parts.",
+        "CFA covers the full investment-management curriculum (equity, fixed income, portfolio management); FRM concentrates specifically on market, credit, operational, and liquidity risk.",
+        "CFA is administered by CFA Institute; FRM is administered by GARP.",
+        "CFA has no formal work-experience requirement to sit the exams (only to receive the charter); FRM requires 2 years of relevant experience before the designation is awarded, similarly after passing both parts."
+      ],
+      "similarities": [
+        "Both are globally recognized, employer-respected credentials rather than academic degrees.",
+        "Both require passing sequential, cumulative exam stages rather than a single sitting.",
+        "Both are commonly pursued while working full-time in a related role.",
+        "Neither requires a specific undergraduate degree to register."
+      ],
+      "decisionMatrix": [
+        { "goal": "Break into equity or fixed-income research", "recommendedCertSlug": "cfa" },
+        { "goal": "Move into a bank or asset manager's risk function", "recommendedCertSlug": "frm" },
+        { "goal": "Build a long-term portfolio-management career", "recommendedCertSlug": "cfa" },
+        { "goal": "Complete a rigorous credential in the shortest reasonable time", "recommendedCertSlug": "frm" }
+      ],
+      "relatedFaqIds": ["frm-vs-cfa", "cfa-worth-it"],
+      "lastUpdated": "2025-01-01",
+      "dataStatus": "placeholder"
+    },
+    {
+      "slug": "cpa-vs-acca",
+      "title": "CPA vs ACCA",
+      "certSlugs": ["cpa", "acca"],
+      "summary": "CPA is licensed state-by-state in the US and is the standard for US audit sign-off authority. ACCA is UK-headquartered and more globally portable across the Commonwealth, Middle East, and parts of Asia.",
+      "recommendationNotes": "Candidates planning a career inside the US audit/tax system typically need CPA. Candidates targeting UK, Gulf, Southeast Asian, or multinational firms often find ACCA more directly relevant.",
+      "audienceRecommendations": [
+        { "audience": "Students", "recommendation": "Choose based on where you intend to work first — CPA for a US-centered career, ACCA for a UK/Commonwealth/Gulf-centered one." },
+        { "audience": "Career switchers", "recommendation": "ACCA's exemptions for relevant degrees can shorten the path if you already have accounting coursework; CPA's 150-hour rule may require additional credit hours." },
+        { "audience": "Investment banking", "recommendation": "Neither is typical for front-office IB roles; both are more relevant to finance/accounting support functions within a bank." },
+        { "audience": "Equity research", "recommendation": "Neither is a direct fit — CFA is the more relevant credential for research roles." },
+        { "audience": "Risk management", "recommendation": "Neither is a direct fit — FRM is the more relevant credential for risk roles." },
+        { "audience": "Corporate finance", "recommendation": "Both apply well to corporate accounting and finance functions; the choice again comes down to target geography." },
+        { "audience": "Accounting", "recommendation": "This is the core use case for both — CPA for US audit/tax licensure, ACCA for international accounting practice." }
+      ],
+      "difficultyComparisonNotes": "CPA is four exam sections completed under continuous testing, with the 150-hour education requirement often meaning extra coursework beyond a standard bachelor's degree. ACCA is a longer syllabus at 13 exams, but sat over a more flexible multi-year timeline with broad exemptions available for related degrees. Neither is straightforwardly \"harder\" — the two have different structures rather than a comparable single difficulty axis.",
+      "studyCommitmentNotes": "CPA candidates typically complete all four sections within one to two years once eligible. ACCA candidates typically take two to four years to complete the full 13-paper structure alongside practical experience, though exemptions can shorten this.",
+      "keyDifferences": [
+        "CPA licensure is granted by individual US State Boards of Accountancy; ACCA is a single global qualification administered from the UK.",
+        "CPA is required for audit sign-off authority in the United States; ACCA does not automatically confer that authority.",
+        "ACCA's syllabus (13 papers) is structurally longer than CPA's four sections, though exemptions can reduce it.",
+        "ACCA has a formal 36-month practical-experience requirement built into the qualification; CPA experience requirements vary by state board."
+      ],
+      "similarities": [
+        "Both are professional (not academic) accounting credentials with recurring continuing-education requirements.",
+        "Both require passing a defined set of exams plus a practical-experience component.",
+        "Both are widely recognized by employers as the standard entry credential into public accounting in their respective regions.",
+        "Both can be started while still completing a relevant undergraduate degree, subject to specific rules."
+      ],
+      "decisionMatrix": [
+        { "goal": "Sign audit opinions in the United States", "recommendedCertSlug": "cpa" },
+        { "goal": "Build an accounting career across the UK, Gulf, or Southeast Asia", "recommendedCertSlug": "acca" },
+        { "goal": "Work at a US-based public accounting firm", "recommendedCertSlug": "cpa" },
+        { "goal": "Stay flexible across multiple international markets", "recommendedCertSlug": "acca" }
+      ],
+      "relatedFaqIds": ["cpa-vs-acca"],
+      "lastUpdated": "2025-01-01",
+      "dataStatus": "placeholder"
+    },
+    {
+      "slug": "cfa-vs-fmva",
+      "title": "CFA vs FMVA",
+      "certSlugs": ["cfa", "fmva"],
+      "summary": "CFA is a multi-year, proctored, three-level credential with broad scope. FMVA is a shorter, self-paced, skills-focused credential concentrated on modeling and valuation technique.",
+      "recommendationNotes": "FMVA is often used as an early, faster-to-complete skills credential; CFA is a longer-horizon credential more heavily weighted by employers in research and portfolio-management hiring.",
+      "audienceRecommendations": [
+        { "audience": "Students", "recommendation": "FMVA is a reasonable first step to build practical Excel and modeling skill before or alongside starting CFA Level I." },
+        { "audience": "Career switchers", "recommendation": "FMVA's shorter, self-paced format can demonstrate applied skill quickly; CFA is a longer-term investment better suited once your target role is confirmed." },
+        { "audience": "Investment banking", "recommendation": "FMVA's modeling focus maps closely to junior IB analyst work; CFA is a longer-horizon credential some IB analysts pursue later." },
+        { "audience": "Equity research", "recommendation": "CFA is the stronger long-term signal for research roles; FMVA can complement it with applied modeling technique." },
+        { "audience": "Risk management", "recommendation": "Neither is a direct fit — see FRM instead." },
+        { "audience": "Corporate finance", "recommendation": "FMVA's applied modeling curriculum maps directly onto FP&A and corporate finance analyst work." },
+        { "audience": "Accounting", "recommendation": "Neither is accounting-focused — see CPA or ACCA instead." }
+      ],
+      "difficultyComparisonNotes": "CFA is a multi-year, proctored, three-level program with historically demanding pass rates. FMVA is a self-paced, course-based credential with embedded assessments rather than a single high-stakes proctored exam, making it a meaningfully lower time-and-difficulty commitment.",
+      "studyCommitmentNotes": "FMVA can typically be completed in a few months of part-time study. CFA typically takes two to four years across all three levels. If you need a credential quickly, FMVA is the faster path; if you're building a long-term investment career, CFA's depth is the bigger long-term investment.",
+      "keyDifferences": [
+        "CFA is a three-level, proctored program; FMVA is a self-paced, course-based program with no fixed exam windows.",
+        "CFA covers the full investment-management curriculum; FMVA concentrates specifically on Excel, financial modeling, and valuation technique.",
+        "CFA typically takes two to four years to complete; FMVA is typically completed in months.",
+        "CFA has broader, deeper market recognition in investment-management hiring; FMVA is more narrowly recognized as a modeling-skill credential."
+      ],
+      "similarities": [
+        "Both cover valuation methodology (DCF, comparable company analysis) as part of their curriculum.",
+        "Both are pursued by candidates targeting finance analyst roles.",
+        "Neither requires a specific undergraduate degree to enroll.",
+        "Both can be started without employer sponsorship."
+      ],
+      "decisionMatrix": [
+        { "goal": "Prove applied modeling skill quickly for an internship or entry-level role", "recommendedCertSlug": "fmva" },
+        { "goal": "Build a long-term career in investment research or portfolio management", "recommendedCertSlug": "cfa" },
+        { "goal": "Strengthen a corporate finance / FP&A skill set", "recommendedCertSlug": "fmva" },
+        { "goal": "Maximize credential recognition for buy-side hiring", "recommendedCertSlug": "cfa" }
+      ],
+      "relatedFaqIds": [],
+      "lastUpdated": "2025-01-01",
+      "dataStatus": "placeholder"
+    }
+  ]
+}

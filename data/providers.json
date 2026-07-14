@@ -1,0 +1,45 @@
+{
+  "_schema": "Issuing/administering bodies for certifications. Provider detail pages are planned (see README) but not yet routed in V1 — this file exists so certifications.json can reference a stable providerId.",
+  "providers": [
+    {
+      "id": "cfa-institute",
+      "name": "CFA Institute",
+      "website": "https://www.cfainstitute.org",
+      "headquarters": "Charlottesville, Virginia, USA",
+      "description": "Global association of investment professionals that administers the CFA and other credentials.",
+      "dataStatus": "placeholder"
+    },
+    {
+      "id": "aicpa",
+      "name": "AICPA & CIMA",
+      "website": "https://www.aicpa-cima.com",
+      "headquarters": "New York, USA / London, UK",
+      "description": "Body overseeing the CPA credential in the United States in partnership with state boards of accountancy.",
+      "dataStatus": "placeholder"
+    },
+    {
+      "id": "garp",
+      "name": "Global Association of Risk Professionals (GARP)",
+      "website": "https://www.garp.org",
+      "headquarters": "Jersey City, New Jersey, USA",
+      "description": "Administers the FRM and other risk-management credentials.",
+      "dataStatus": "placeholder"
+    },
+    {
+      "id": "accaglobal",
+      "name": "ACCA (Association of Chartered Certified Accountants)",
+      "website": "https://www.accaglobal.com",
+      "headquarters": "London, UK",
+      "description": "Global professional accountancy body headquartered in the UK, with strong recognition across the Commonwealth and Asia.",
+      "dataStatus": "placeholder"
+    },
+    {
+      "id": "corporate-finance-institute",
+      "name": "Corporate Finance Institute (CFI)",
+      "website": "https://corporatefinanceinstitute.com",
+      "headquarters": "Vancouver, Canada",
+      "description": "Online training provider that administers the FMVA and related financial-modeling credentials.",
+      "dataStatus": "placeholder"
+    }
+  ]
+}

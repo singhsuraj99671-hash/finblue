@@ -1,0 +1,29 @@
+{
+  "_schema": "Reusable FAQ entries, rendered on certification pages via relatedFaqIds and eligible for FAQPage schema.",
+  "faqs": [
+    {
+      "id": "cfa-worth-it",
+      "question": "Is the CFA charter worth it?",
+      "answer": "It depends on the target role. For buy-side research, portfolio management, and equity or fixed-income analysis roles, the CFA charter is widely recognized and often explicitly preferred. For roles outside investment management, the time investment (commonly multiple years across three levels) may outweigh the benefit — see the Careers section on each certification page for role-level detail.",
+      "relatedCertSlugs": ["cfa"]
+    },
+    {
+      "id": "cfa-vs-mba",
+      "question": "Should I get a CFA charter or an MBA?",
+      "answer": "They serve different purposes and aren't strict substitutes. An MBA is a broad management credential with a strong network and often a career-switch function; the CFA charter is a deep, investment-specific technical credential. Some candidates pursue both, sequencing an MBA around Level II or III.",
+      "relatedCertSlugs": ["cfa"]
+    },
+    {
+      "id": "frm-vs-cfa",
+      "question": "Is FRM easier than CFA?",
+      "answer": "FRM has two exam parts versus the CFA program's three levels, and candidates without a strong quantitative background may still find FRM Part I demanding. Difficulty comparisons depend heavily on a candidate's existing background in statistics and financial markets.",
+      "relatedCertSlugs": ["frm", "cfa"]
+    },
+    {
+      "id": "cpa-vs-acca",
+      "question": "Can ACCA holders work as a CPA in the United States?",
+      "answer": "Not automatically. CPA licensure in the US is granted state-by-state and generally requires meeting that state board's education, examination, and experience requirements directly; ACCA membership does not itself confer a US CPA license, though some credits or exemptions may apply depending on the jurisdiction.",
+      "relatedCertSlugs": ["cpa", "acca"]
+    }
+  ]
+}

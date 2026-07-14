@@ -1,0 +1,1010 @@
+{
+  "_schema": "Core certification records. Numeric fields marked dataStatus:'placeholder' are structural examples only and must be verified against the issuing body before publish (see /editorial-policy). CFA is the flagship, fully-detailed record used to design the certification-page template; other records are structurally complete but lighter.",
+  "certifications": [
+    {
+      "slug": "cfa",
+      "name": "Chartered Financial Analyst",
+      "shortName": "CFA",
+      "providerId": "cfa-institute",
+      "categorySlug": "investment-management",
+      "countryCodes": [
+        "us",
+        "ca",
+        "uk",
+        "au",
+        "sg",
+        "ae"
+      ],
+      "summary": "A three-level, globally recognized credential in investment analysis and portfolio management, administered by CFA Institute.",
+      "description": "The CFA charter is aimed at investment analysts, portfolio managers, and research professionals. It is organized into three sequential exam levels covering ethics, quantitative methods, economics, financial statement analysis, corporate finance, equity, fixed income, derivatives, alternative investments, and portfolio management. It is widely treated as the default credential for buy-side research and portfolio-management roles, and is frequently listed as preferred or required in job postings for equity research, asset management, and institutional investing.",
+      "difficulty": "Very High",
+      "careerLevel": "Entry-level candidates through senior portfolio managers; most charterholders begin the program early in their career.",
+      "examFormat": "Computer-based, three levels (Level I, II, III), taken sequentially",
+      "estimatedStudyHours": {
+        "min": 300,
+        "max": 1000,
+        "perLevel": true,
+        "dataStatus": "placeholder"
+      },
+      "typicalCompletionYears": {
+        "min": 2,
+        "max": 4,
+        "dataStatus": "placeholder"
+      },
+      "passRatePercent": {
+        "levelI": null,
+        "levelII": null,
+        "levelIII": null,
+        "dataStatus": "placeholder"
+      },
+      "renewalRequired": false,
+      "cpeHours": null,
+      "salaryImpactUSD": {
+        "entryLevel": null,
+        "midLevel": null,
+        "senior": null,
+        "dataStatus": "placeholder"
+      },
+      "recommendedOrder": "Most candidates take Level I, work for 6-9 months, then sit Level II, followed by Level III roughly a year later. Some accelerate by registering for consecutive windows, but CFA Institute and most prep providers recommend a study gap of several months between levels to allow work experience and prerequisite hours to build.",
+      "studyTimeline": [
+        {
+          "phase": "Level I foundations",
+          "weeks": 20,
+          "description": "Ethics, quant methods, economics, and financial statement analysis."
+        },
+        {
+          "phase": "Level II application",
+          "weeks": 24,
+          "description": "Asset valuation applied through item-set (vignette) questions."
+        },
+        {
+          "phase": "Level III synthesis",
+          "weeks": 24,
+          "description": "Portfolio management, constructed-response and item-set format."
+        }
+      ],
+      "eligibility": {
+        "education": "Bachelor's degree, or be in the final year of a bachelor's degree program, at the time of registration.",
+        "workExperience": "If no bachelor's degree, 4,000 hours of qualified professional work experience and/or higher education, acquired over a minimum of three sequential years, may substitute.",
+        "language": "Exams are administered in English only.",
+        "prerequisites": "A valid international travel passport is required for exam-day identification; there is no minimum GPA or coursework requirement.",
+        "dataStatus": "placeholder"
+      },
+      "examStructure": {
+        "levels": [
+          {
+            "name": "Level I",
+            "subjects": [
+              "Ethical and Professional Standards",
+              "Quantitative Methods",
+              "Economics",
+              "Financial Statement Analysis",
+              "Corporate Issuers",
+              "Equity Investments",
+              "Fixed Income",
+              "Derivatives",
+              "Alternative Investments",
+              "Portfolio Management"
+            ],
+            "format": "180 multiple-choice questions across two 2 hr 12 min sessions",
+            "passingRequirement": "Minimum passing score set by CFA Institute's Board of Governors each cycle; not a fixed percentage."
+          },
+          {
+            "name": "Level II",
+            "subjects": [
+              "Same topic areas as Level I, tested in greater depth via item sets",
+              "Heavier weighting on Equity, Fixed Income, and Financial Statement Analysis"
+            ],
+            "format": "Item-set (vignette) questions across two sessions",
+            "passingRequirement": "Minimum passing score set by CFA Institute's Board of Governors each cycle; not a fixed percentage."
+          },
+          {
+            "name": "Level III",
+            "subjects": [
+              "Portfolio Management and Wealth Planning emphasized",
+              "Constructed-response (essay) and item-set questions"
+            ],
+            "format": "Mixed constructed-response and item-set questions across two sessions",
+            "passingRequirement": "Minimum passing score set by CFA Institute's Board of Governors each cycle; not a fixed percentage."
+          }
+        ],
+        "examWindows": "Level I offered up to 4 times per year; Levels II and III offered less frequently \u2014 confirm current windows on the official site.",
+        "dataStatus": "placeholder"
+      },
+      "whyChoose": {
+        "overview": "The CFA charter is a deep, technical credential built specifically for investment analysis and portfolio management, rather than a general business qualification. Its value comes from broad recognition among asset managers, and from a curriculum that stays closely aligned with what buy-side and sell-side research roles actually require.",
+        "advantages": [
+          "Widely recognized by name across asset management, equity research, and institutional investing globally",
+          "Curriculum is directly applicable to day-to-day investment analysis work, not abstract theory",
+          "No employer sponsorship or specific undergraduate major required to register",
+          "Charter does not expire and has no mandatory continuing-education renewal fee structure like some licenses"
+        ],
+        "bestFor": [
+          "Aspiring or current equity/fixed-income research analysts",
+          "Portfolio managers and those aiming for portfolio management roles",
+          "Professionals targeting asset management, hedge funds, or institutional investing"
+        ],
+        "avoidIf": [
+          "Your target role is primarily audit, tax, or financial reporting \u2014 CPA or ACCA is more directly relevant",
+          "You need a credential completed in under a year \u2014 CFA is a multi-year commitment for most candidates",
+          "Your interest is corporate financial modeling rather than investment analysis \u2014 FMVA may fit better"
+        ]
+      },
+      "careerOpportunities": {
+        "typicalEmployers": [
+          "Asset management firms",
+          "Hedge funds",
+          "Investment banks (research divisions)",
+          "Pension and sovereign wealth funds",
+          "Wealth management firms"
+        ],
+        "industries": [
+          "Investment management",
+          "Institutional investing",
+          "Equity and fixed-income research",
+          "Private wealth management"
+        ],
+        "progression": [
+          {
+            "stage": "Research / investment analyst",
+            "description": "Typical entry point while completing the earlier exam levels."
+          },
+          {
+            "stage": "Senior analyst / associate portfolio manager",
+            "description": "Common progression after completing the charter and gaining several years of experience."
+          },
+          {
+            "stage": "Portfolio manager",
+            "description": "Longer-term progression for charterholders who move into direct portfolio decision-making."
+          }
+        ]
+      },
+      "costs": {
+        "registration": {
+          "min": 350,
+          "max": 350,
+          "currency": "USD",
+          "dataStatus": "placeholder"
+        },
+        "examFees": {
+          "min": 900,
+          "max": 1200,
+          "currency": "USD",
+          "perLevel": true,
+          "dataStatus": "placeholder"
+        },
+        "studyMaterial": {
+          "min": 150,
+          "max": 1500,
+          "currency": "USD",
+          "dataStatus": "placeholder"
+        },
+        "retakeFees": {
+          "min": 900,
+          "max": 1200,
+          "currency": "USD",
+          "dataStatus": "placeholder"
+        }
+      },
+      "prosAndCons": {
+        "pros": [
+          "Strong, specific brand recognition in investment management hiring",
+          "No employer sponsorship needed to enroll",
+          "Curriculum overlaps heavily with real analyst workflows",
+          "Charter has no recurring renewal fee once earned"
+        ],
+        "cons": [
+          "Very high time investment \u2014 commonly 2-4 years across three levels",
+          "Historically demanding pass rates at each level",
+          "Less relevant outside investment management (e.g., audit, corporate tax)",
+          "Requires qualifying work experience before the charter is actually awarded, even after passing all three levels"
+        ]
+      },
+      "relatedFaqIds": [
+        "cfa-worth-it",
+        "cfa-vs-mba"
+      ],
+      "sources": [
+        {
+          "title": "CFA Institute \u2014 Program overview",
+          "url": "https://www.cfainstitute.org/programs/cfa-program",
+          "retrieved": "placeholder"
+        },
+        {
+          "title": "CFA Institute \u2014 Candidate handbook",
+          "url": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources",
+          "retrieved": "placeholder"
+        },
+        {
+          "title": "CFA Institute \u2014 Fees and dates",
+          "url": "https://www.cfainstitute.org/programs/cfa-program/register",
+          "retrieved": "placeholder"
+        }
+      ],
+      "lastUpdated": "2025-01-01",
+      "dataStatus": "placeholder"
+    },
+    {
+      "slug": "cpa",
+      "name": "Certified Public Accountant",
+      "shortName": "CPA",
+      "providerId": "aicpa",
+      "categorySlug": "accounting-audit",
+      "countryCodes": [
+        "us",
+        "ca"
+      ],
+      "summary": "The principal accounting and audit license in the United States, granted by individual State Boards of Accountancy following the Uniform CPA Examination.",
+      "description": "CPA licensure covers auditing and attestation, financial accounting and reporting, taxation, and business environment concepts. Requirements (education hours, work experience, ethics exam) vary by state board rather than a single national body.",
+      "difficulty": "High",
+      "careerLevel": "Early-career accountants through partners at public accounting firms.",
+      "examFormat": "Computer-based, four sections (AUD, FAR, REG, plus a discipline section)",
+      "estimatedStudyHours": {
+        "min": 300,
+        "max": 500,
+        "perLevel": false,
+        "dataStatus": "placeholder"
+      },
+      "typicalCompletionYears": {
+        "min": 1,
+        "max": 2,
+        "dataStatus": "placeholder"
+      },
+      "passRatePercent": {
+        "overall": null,
+        "dataStatus": "placeholder"
+      },
+      "renewalRequired": true,
+      "cpeHours": {
+        "annual": null,
+        "dataStatus": "placeholder"
+      },
+      "salaryImpactUSD": {
+        "entryLevel": null,
+        "midLevel": null,
+        "senior": null,
+        "dataStatus": "placeholder"
+      },
+      "recommendedOrder": "Most candidates take FAR first as the heaviest section, followed by AUD and REG, finishing with the chosen discipline section \u2014 but state boards do not require a fixed order.",
+      "studyTimeline": [
+        {
+          "phase": "FAR",
+          "weeks": 8,
+          "description": "Financial Accounting and Reporting, typically the heaviest section."
+        },
+        {
+          "phase": "AUD",
+          "weeks": 6,
+          "description": "Auditing and Attestation."
+        },
+        {
+          "phase": "REG",
+          "weeks": 6,
+          "description": "Regulation: tax and business law."
+        },
+        {
+          "phase": "Discipline section",
+          "weeks": 6,
+          "description": "Candidate's choice of one discipline section."
+        }
+      ],
+      "eligibility": {
+        "education": "Typically 150 semester hours of education, though the exact figure varies by state board.",
+        "workExperience": "Most state boards require 1-2 years of relevant work experience under a licensed CPA before full licensure.",
+        "language": "Exams are administered in English.",
+        "prerequisites": "Requirements (hours, experience, ethics exam) vary by state board of accountancy \u2014 confirm with your specific state.",
+        "dataStatus": "placeholder"
+      },
+      "examStructure": {
+        "levels": [
+          {
+            "name": "AUD",
+            "subjects": [
+              "Auditing and Attestation"
+            ],
+            "format": "Multiple choice, task-based simulations",
+            "passingRequirement": "Scaled score of 75 or above per section"
+          },
+          {
+            "name": "FAR",
+            "subjects": [
+              "Financial Accounting and Reporting"
+            ],
+            "format": "Multiple choice, task-based simulations",
+            "passingRequirement": "Scaled score of 75 or above per section"
+          },
+          {
+            "name": "REG",
+            "subjects": [
+              "Regulation: tax, ethics, business law"
+            ],
+            "format": "Multiple choice, task-based simulations",
+            "passingRequirement": "Scaled score of 75 or above per section"
+          },
+          {
+            "name": "Discipline section",
+            "subjects": [
+              "Candidate's choice: BAR, ISC, or TCP"
+            ],
+            "format": "Multiple choice, task-based simulations",
+            "passingRequirement": "Scaled score of 75 or above per section"
+          }
+        ],
+        "examWindows": "Continuous testing year-round under current CPA Exam windows \u2014 confirm with your state board.",
+        "dataStatus": "placeholder"
+      },
+      "whyChoose": {
+        "overview": "CPA is the license required to sign audit opinions and practice public accounting in the United States, making it close to mandatory for a US audit or tax career track rather than optional.",
+        "advantages": [
+          "Required for audit sign-off authority in the US",
+          "Broadly recognized across accounting, tax, and corporate finance roles",
+          "Portable across most US employers within the same state licensure framework"
+        ],
+        "bestFor": [
+          "Candidates pursuing US public accounting, audit, or tax careers",
+          "Corporate accounting professionals seeking licensure"
+        ],
+        "avoidIf": [
+          "You plan to work primarily outside the US and Canada \u2014 ACCA may be more portable",
+          "Your target role is investment analysis rather than accounting/audit \u2014 consider CFA"
+        ]
+      },
+      "careerOpportunities": {
+        "typicalEmployers": [
+          "Public accounting firms",
+          "Corporate finance and accounting departments",
+          "Government agencies"
+        ],
+        "industries": [
+          "Public accounting",
+          "Corporate accounting",
+          "Tax advisory"
+        ],
+        "progression": [
+          {
+            "stage": "Staff accountant / associate",
+            "description": "Common entry point while completing exam sections."
+          },
+          {
+            "stage": "Senior associate / manager",
+            "description": "Typical progression after licensure and several years of experience."
+          },
+          {
+            "stage": "Partner",
+            "description": "Longer-term path at public accounting firms."
+          }
+        ]
+      },
+      "costs": {
+        "registration": {
+          "min": 100,
+          "max": 300,
+          "currency": "USD",
+          "dataStatus": "placeholder"
+        },
+        "examFees": {
+          "min": 250,
+          "max": 350,
+          "currency": "USD",
+          "perLevel": true,
+          "dataStatus": "placeholder"
+        },
+        "studyMaterial": {
+          "min": 1000,
+          "max": 3000,
+          "currency": "USD",
+          "dataStatus": "placeholder"
+        },
+        "retakeFees": {
+          "min": 250,
+          "max": 350,
+          "currency": "USD",
+          "dataStatus": "placeholder"
+        }
+      },
+      "prosAndCons": {
+        "pros": [
+          "Required for US audit practice",
+          "Strong domestic recognition",
+          "Continuous testing windows offer scheduling flexibility"
+        ],
+        "cons": [
+          "Requirements fragmented across 50+ state boards",
+          "150-hour education requirement can mean extra coursework",
+          "Limited direct recognition outside North America"
+        ]
+      },
+      "relatedFaqIds": [
+        "cpa-vs-acca"
+      ],
+      "sources": [
+        {
+          "title": "AICPA & CIMA \u2014 CPA Exam",
+          "url": "https://www.aicpa-cima.com/resources/landing/cpa-exam",
+          "retrieved": "placeholder"
+        }
+      ],
+      "lastUpdated": "2025-01-01",
+      "dataStatus": "placeholder"
+    },
+    {
+      "slug": "frm",
+      "name": "Financial Risk Manager",
+      "shortName": "FRM",
+      "providerId": "garp",
+      "categorySlug": "risk-management",
+      "countryCodes": [
+        "us",
+        "ca",
+        "uk",
+        "au",
+        "sg",
+        "ae"
+      ],
+      "summary": "A two-part credential focused on market, credit, operational, and liquidity risk, administered by GARP.",
+      "description": "FRM Part I covers foundational risk-measurement tools and quantitative methods. Part II applies those tools to market, credit, operational, and integrated risk management, plus current issues in financial markets.",
+      "difficulty": "High",
+      "careerLevel": "Early-career through senior risk professionals.",
+      "examFormat": "Computer-based, two parts (Part I, Part II), taken sequentially",
+      "estimatedStudyHours": {
+        "min": 200,
+        "max": 400,
+        "perLevel": true,
+        "dataStatus": "placeholder"
+      },
+      "typicalCompletionYears": {
+        "min": 1,
+        "max": 2,
+        "dataStatus": "placeholder"
+      },
+      "passRatePercent": {
+        "partI": null,
+        "partII": null,
+        "dataStatus": "placeholder"
+      },
+      "renewalRequired": false,
+      "cpeHours": null,
+      "salaryImpactUSD": {
+        "entryLevel": null,
+        "midLevel": null,
+        "senior": null,
+        "dataStatus": "placeholder"
+      },
+      "recommendedOrder": "Part I is a prerequisite for sitting Part II; most candidates leave a several-month gap between the two to allow work experience toward the eventual designation to accrue.",
+      "studyTimeline": [
+        {
+          "phase": "Part I",
+          "weeks": 16,
+          "description": "Quantitative analysis, financial markets, valuation and risk models."
+        },
+        {
+          "phase": "Part II",
+          "weeks": 16,
+          "description": "Market, credit, operational, and integrated risk applications."
+        }
+      ],
+      "eligibility": {
+        "education": "No formal education prerequisite to sit the exam.",
+        "workExperience": "2 years of relevant work experience required before the FRM designation is awarded, though the exams can be sat beforehand.",
+        "language": "Exams are administered in English.",
+        "prerequisites": "Part I must be passed before Part II can be attempted.",
+        "dataStatus": "placeholder"
+      },
+      "examStructure": {
+        "levels": [
+          {
+            "name": "Part I",
+            "subjects": [
+              "Foundations of Risk Management",
+              "Quantitative Analysis",
+              "Financial Markets and Products",
+              "Valuation and Risk Models"
+            ],
+            "format": "100 multiple-choice questions",
+            "passingRequirement": "Pass mark set by GARP each cycle; not disclosed as a fixed percentage."
+          },
+          {
+            "name": "Part II",
+            "subjects": [
+              "Market Risk",
+              "Credit Risk",
+              "Operational Risk and Resiliency",
+              "Liquidity and Treasury Risk",
+              "Risk Management and Investment Management",
+              "Current Issues in Financial Markets"
+            ],
+            "format": "80 multiple-choice questions",
+            "passingRequirement": "Pass mark set by GARP each cycle; not disclosed as a fixed percentage."
+          }
+        ],
+        "examWindows": "Offered in defined May and November windows \u2014 confirm current dates on the official site.",
+        "dataStatus": "placeholder"
+      },
+      "whyChoose": {
+        "overview": "FRM is the most widely recognized specialist credential for risk management roles, with a narrower and more technical focus than CFA.",
+        "advantages": [
+          "Deep, specific coverage of market/credit/operational risk",
+          "Two-part structure is shorter than CFA's three levels",
+          "Strong recognition among banks and risk-management functions"
+        ],
+        "bestFor": [
+          "Aspiring or current risk analysts and risk managers",
+          "Treasury and regulatory-reporting professionals"
+        ],
+        "avoidIf": [
+          "Your goal is broad investment management rather than risk \u2014 CFA is broader",
+          "You want a credential with no quantitative prerequisite background"
+        ]
+      },
+      "careerOpportunities": {
+        "typicalEmployers": [
+          "Banks",
+          "Asset managers",
+          "Regulatory bodies",
+          "Corporate treasury functions"
+        ],
+        "industries": [
+          "Risk management",
+          "Banking",
+          "Treasury"
+        ],
+        "progression": [
+          {
+            "stage": "Risk analyst",
+            "description": "Common entry point while completing both exam parts."
+          },
+          {
+            "stage": "Senior risk analyst / risk manager",
+            "description": "Typical progression after the designation is awarded."
+          },
+          {
+            "stage": "Head of risk / CRO track",
+            "description": "Longer-term progression for senior risk professionals."
+          }
+        ]
+      },
+      "costs": {
+        "registration": {
+          "min": 400,
+          "max": 400,
+          "currency": "USD",
+          "dataStatus": "placeholder"
+        },
+        "examFees": {
+          "min": 450,
+          "max": 750,
+          "currency": "USD",
+          "perLevel": true,
+          "dataStatus": "placeholder"
+        },
+        "studyMaterial": {
+          "min": 150,
+          "max": 800,
+          "currency": "USD",
+          "dataStatus": "placeholder"
+        },
+        "retakeFees": {
+          "min": 450,
+          "max": 750,
+          "currency": "USD",
+          "dataStatus": "placeholder"
+        }
+      },
+      "prosAndCons": {
+        "pros": [
+          "Shorter path than CFA (two parts vs. three levels)",
+          "Highly specific to risk-management roles",
+          "Well recognized among banks globally"
+        ],
+        "cons": [
+          "Requires a solid quantitative background to move quickly",
+          "Narrower applicability outside risk functions",
+          "Designation withheld until work-experience requirement is met"
+        ]
+      },
+      "relatedFaqIds": [
+        "frm-vs-cfa"
+      ],
+      "sources": [
+        {
+          "title": "GARP \u2014 FRM Program",
+          "url": "https://www.garp.org/frm",
+          "retrieved": "placeholder"
+        }
+      ],
+      "lastUpdated": "2025-01-01",
+      "dataStatus": "placeholder"
+    },
+    {
+      "slug": "acca",
+      "name": "Association of Chartered Certified Accountants",
+      "shortName": "ACCA",
+      "providerId": "accaglobal",
+      "categorySlug": "accounting-audit",
+      "countryCodes": [
+        "uk",
+        "au",
+        "sg",
+        "ae",
+        "ca"
+      ],
+      "summary": "A UK-headquartered global accounting qualification built from Applied Knowledge, Applied Skills, and Strategic Professional exam levels.",
+      "description": "ACCA is structured across three exam levels plus an Ethics and Professional Skills module and a practical-experience requirement, and is widely recognized across the Commonwealth, the Middle East, and parts of Asia.",
+      "difficulty": "High",
+      "careerLevel": "Students and early-career accountants through senior finance professionals.",
+      "examFormat": "Computer-based, 13 exams across three levels (exemptions available for relevant prior study)",
+      "estimatedStudyHours": {
+        "min": 300,
+        "max": 500,
+        "perLevel": false,
+        "dataStatus": "placeholder"
+      },
+      "typicalCompletionYears": {
+        "min": 2,
+        "max": 4,
+        "dataStatus": "placeholder"
+      },
+      "passRatePercent": {
+        "overall": null,
+        "dataStatus": "placeholder"
+      },
+      "renewalRequired": true,
+      "cpeHours": {
+        "annual": null,
+        "dataStatus": "placeholder"
+      },
+      "salaryImpactUSD": {
+        "entryLevel": null,
+        "midLevel": null,
+        "senior": null,
+        "dataStatus": "placeholder"
+      },
+      "recommendedOrder": "Applied Knowledge exams first, then Applied Skills, then Strategic Professional (two essential plus two of four optional papers), with the Ethics and Professional Skills module and practical experience completed alongside.",
+      "studyTimeline": [
+        {
+          "phase": "Applied Knowledge",
+          "weeks": 12,
+          "description": "Business, technology, management accounting, and financial accounting foundations."
+        },
+        {
+          "phase": "Applied Skills",
+          "weeks": 24,
+          "description": "Corporate law, performance management, taxation, audit, and financial reporting."
+        },
+        {
+          "phase": "Strategic Professional",
+          "weeks": 20,
+          "description": "Two essential and two of four optional case-study-based exams."
+        }
+      ],
+      "eligibility": {
+        "education": "No formal prerequisite for the entry route; exemptions available for relevant degrees.",
+        "workExperience": "36 months of relevant practical experience required for full membership, which can be completed before, during, or after the exams.",
+        "language": "Exams are administered in English.",
+        "prerequisites": "Ethics and Professional Skills module required in addition to the 13 exams.",
+        "dataStatus": "placeholder"
+      },
+      "examStructure": {
+        "levels": [
+          {
+            "name": "Applied Knowledge",
+            "subjects": [
+              "Business and Technology",
+              "Management Accounting",
+              "Financial Accounting"
+            ],
+            "format": "Computer-based exam",
+            "passingRequirement": "50% pass mark per paper"
+          },
+          {
+            "name": "Applied Skills",
+            "subjects": [
+              "Corporate and Business Law",
+              "Performance Management",
+              "Taxation",
+              "Financial Reporting",
+              "Audit and Assurance",
+              "Financial Management"
+            ],
+            "format": "Computer-based exam",
+            "passingRequirement": "50% pass mark per paper"
+          },
+          {
+            "name": "Strategic Professional",
+            "subjects": [
+              "Strategic Business Leader",
+              "Strategic Business Reporting",
+              "plus two of four optional papers"
+            ],
+            "format": "Case-study based computer exam",
+            "passingRequirement": "50% pass mark per paper"
+          }
+        ],
+        "examWindows": "Offered in four sessions per year (March, June, September, December) \u2014 confirm current dates on the official site.",
+        "dataStatus": "placeholder"
+      },
+      "whyChoose": {
+        "overview": "ACCA is the most globally portable accounting qualification for candidates who don't expect to build their career solely inside the US CPA licensure system.",
+        "advantages": [
+          "Strong recognition across the UK, Commonwealth, Middle East, and parts of Asia",
+          "Flexible entry route with exemptions for relevant degrees",
+          "Exams can be completed while working full-time"
+        ],
+        "bestFor": [
+          "Candidates targeting UK, Gulf, or Southeast Asian accounting careers",
+          "Professionals wanting one qualification usable across multiple countries"
+        ],
+        "avoidIf": [
+          "You specifically need US CPA audit sign-off authority \u2014 ACCA does not automatically confer that",
+          "You want the shortest possible path \u2014 13 exams is a longer syllabus than most alternatives"
+        ]
+      },
+      "careerOpportunities": {
+        "typicalEmployers": [
+          "Public accounting and audit firms",
+          "Multinational corporates",
+          "Financial services firms"
+        ],
+        "industries": [
+          "Public accounting",
+          "Corporate finance",
+          "Audit and assurance"
+        ],
+        "progression": [
+          {
+            "stage": "Trainee / associate",
+            "description": "Common entry point while completing exams and practical experience."
+          },
+          {
+            "stage": "Senior associate / manager",
+            "description": "Typical progression after ACCA membership is granted."
+          },
+          {
+            "stage": "Finance director / partner",
+            "description": "Longer-term progression for senior members."
+          }
+        ]
+      },
+      "costs": {
+        "registration": {
+          "min": 90,
+          "max": 90,
+          "currency": "GBP",
+          "dataStatus": "placeholder"
+        },
+        "examFees": {
+          "min": 100,
+          "max": 250,
+          "currency": "GBP",
+          "perLevel": true,
+          "dataStatus": "placeholder"
+        },
+        "studyMaterial": {
+          "min": 500,
+          "max": 1500,
+          "currency": "GBP",
+          "dataStatus": "placeholder"
+        },
+        "retakeFees": {
+          "min": 100,
+          "max": 250,
+          "currency": "GBP",
+          "dataStatus": "placeholder"
+        }
+      },
+      "prosAndCons": {
+        "pros": [
+          "Broad international recognition, especially Commonwealth and Middle East",
+          "Flexible, work-while-you-study structure",
+          "Exemptions available for related degrees"
+        ],
+        "cons": [
+          "13 exams is a long syllabus relative to some alternatives",
+          "Does not automatically grant US CPA audit rights",
+          "Practical experience requirement adds time beyond the exams themselves"
+        ]
+      },
+      "relatedFaqIds": [
+        "cpa-vs-acca"
+      ],
+      "sources": [
+        {
+          "title": "ACCA Global \u2014 Qualification structure",
+          "url": "https://www.accaglobal.com/gb/en/qualifications/why-acca/qualifications.html",
+          "retrieved": "placeholder"
+        }
+      ],
+      "lastUpdated": "2025-01-01",
+      "dataStatus": "placeholder"
+    },
+    {
+      "slug": "fmva",
+      "name": "Financial Modeling & Valuation Analyst",
+      "shortName": "FMVA",
+      "providerId": "corporate-finance-institute",
+      "categorySlug": "financial-modeling",
+      "countryCodes": [
+        "us",
+        "ca",
+        "uk",
+        "au",
+        "sg",
+        "ae"
+      ],
+      "summary": "A self-paced, course-based credential in financial modeling and valuation from Corporate Finance Institute (CFI).",
+      "description": "FMVA is built from a series of self-paced online courses and final exams covering Excel, accounting, financial modeling, valuation, and business intelligence tools, rather than a single high-stakes proctored exam like CFA or FRM.",
+      "difficulty": "Medium",
+      "careerLevel": "Students and early-career analysts.",
+      "examFormat": "Online, self-paced course modules with embedded assessments",
+      "estimatedStudyHours": {
+        "min": 90,
+        "max": 180,
+        "perLevel": false,
+        "dataStatus": "placeholder"
+      },
+      "typicalCompletionYears": {
+        "min": 0.25,
+        "max": 1,
+        "dataStatus": "placeholder"
+      },
+      "passRatePercent": {
+        "overall": null,
+        "dataStatus": "placeholder"
+      },
+      "renewalRequired": false,
+      "cpeHours": null,
+      "salaryImpactUSD": {
+        "entryLevel": null,
+        "midLevel": null,
+        "senior": null,
+        "dataStatus": "placeholder"
+      },
+      "recommendedOrder": "Core modeling and accounting courses first, then valuation, finishing with the capstone modeling exercise \u2014 CFI's platform enforces a suggested course order but allows self-paced completion.",
+      "studyTimeline": [
+        {
+          "phase": "Core modeling",
+          "weeks": 6,
+          "description": "Excel, accounting fundamentals, and three-statement modeling."
+        },
+        {
+          "phase": "Valuation",
+          "weeks": 4,
+          "description": "DCF, comparable company, and precedent transaction methods."
+        },
+        {
+          "phase": "Capstone",
+          "weeks": 2,
+          "description": "Final assessment and case-study modeling exercise."
+        }
+      ],
+      "eligibility": {
+        "education": "None formally required; commonly pursued by students and early-career analysts.",
+        "workExperience": "No work experience requirement.",
+        "language": "Courses are delivered in English.",
+        "prerequisites": "No prerequisite courses required to enroll.",
+        "dataStatus": "placeholder"
+      },
+      "examStructure": {
+        "levels": [
+          {
+            "name": "Core courses",
+            "subjects": [
+              "Excel fundamentals",
+              "Accounting fundamentals",
+              "Three-statement modeling"
+            ],
+            "format": "Embedded quizzes per course",
+            "passingRequirement": "Course-level passing score set by CFI"
+          },
+          {
+            "name": "Valuation courses",
+            "subjects": [
+              "DCF modeling",
+              "Comparable company analysis",
+              "Precedent transactions"
+            ],
+            "format": "Embedded quizzes per course",
+            "passingRequirement": "Course-level passing score set by CFI"
+          },
+          {
+            "name": "Capstone",
+            "subjects": [
+              "Applied case-study modeling exercise"
+            ],
+            "format": "Final project-style assessment",
+            "passingRequirement": "Capstone passing score set by CFI"
+          }
+        ],
+        "examWindows": "Self-paced, no fixed exam windows \u2014 enroll and complete on your own schedule.",
+        "dataStatus": "placeholder"
+      },
+      "whyChoose": {
+        "overview": "FMVA is a fast, applied way to build and prove financial-modeling skill without committing to a multi-year proctored credential.",
+        "advantages": [
+          "Self-paced \u2014 can be completed in months rather than years",
+          "Highly applied: Excel and modeling technique rather than exam theory",
+          "Low prerequisite barrier to entry"
+        ],
+        "bestFor": [
+          "Students preparing for finance internships or entry-level roles",
+          "Early-career analysts wanting to formalize modeling skill quickly"
+        ],
+        "avoidIf": [
+          "You need a credential with the market recognition of CFA or CPA for a long-term investment or accounting career",
+          "You want a single high-stakes proctored exam rather than a course-based structure"
+        ]
+      },
+      "careerOpportunities": {
+        "typicalEmployers": [
+          "Investment banks (junior roles)",
+          "Corporate finance/FP&A teams",
+          "Private equity and venture capital (junior roles)"
+        ],
+        "industries": [
+          "Investment banking",
+          "Corporate finance",
+          "Private equity"
+        ],
+        "progression": [
+          {
+            "stage": "Financial analyst",
+            "description": "Common entry point after completing FMVA."
+          },
+          {
+            "stage": "Senior analyst / associate",
+            "description": "Typical progression combined with on-the-job experience."
+          }
+        ]
+      },
+      "costs": {
+        "registration": {
+          "min": 0,
+          "max": 0,
+          "currency": "USD",
+          "dataStatus": "placeholder"
+        },
+        "examFees": {
+          "min": 497,
+          "max": 850,
+          "currency": "USD",
+          "perLevel": false,
+          "dataStatus": "placeholder"
+        },
+        "studyMaterial": {
+          "min": 0,
+          "max": 0,
+          "currency": "USD",
+          "dataStatus": "placeholder"
+        },
+        "retakeFees": {
+          "min": 0,
+          "max": 150,
+          "currency": "USD",
+          "dataStatus": "placeholder"
+        }
+      },
+      "prosAndCons": {
+        "pros": [
+          "Fast to complete relative to CFA/CPA/FRM/ACCA",
+          "Directly applicable modeling skill",
+          "Self-paced, flexible schedule"
+        ],
+        "cons": [
+          "Less market recognition than CFA, CPA, FRM, or ACCA",
+          "Not a substitute for licensure-required roles (audit sign-off, etc.)",
+          "Course-based assessment carries less signaling weight than a proctored professional exam"
+        ]
+      },
+      "relatedFaqIds": [],
+      "sources": [
+        {
+          "title": "Corporate Finance Institute \u2014 FMVA Program",
+          "url": "https://corporatefinanceinstitute.com/certifications/fmva-certification/",
+          "retrieved": "placeholder"
+        }
+      ],
+      "lastUpdated": "2025-01-01",
+      "dataStatus": "placeholder"
+    }
+  ]
+}

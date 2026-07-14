@@ -1,0 +1,29 @@
+{
+  "_schema": "Top-level subject groupings used for /categories and /categories/[slug].",
+  "categories": [
+    {
+      "slug": "investment-management",
+      "name": "Investment Management",
+      "shortDescription": "Portfolio management, equity and fixed-income analysis, and buy-side research credentials.",
+      "certificationSlugs": ["cfa"]
+    },
+    {
+      "slug": "accounting-audit",
+      "name": "Accounting & Audit",
+      "shortDescription": "Credentials centered on financial reporting, audit, tax, and assurance.",
+      "certificationSlugs": ["cpa", "acca"]
+    },
+    {
+      "slug": "risk-management",
+      "name": "Risk Management",
+      "shortDescription": "Market, credit, and operational risk measurement and governance.",
+      "certificationSlugs": ["frm"]
+    },
+    {
+      "slug": "financial-modeling",
+      "name": "Financial Modeling & Valuation",
+      "shortDescription": "Applied modeling, valuation, and corporate finance skill credentials.",
+      "certificationSlugs": ["fmva"]
+    }
+  ]
+}

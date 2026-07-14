@@ -1,0 +1,41 @@
+{
+  "_schema": "Career paths referenced from certification pages ('who this is for').",
+  "careers": [
+    {
+      "slug": "equity-research-analyst",
+      "title": "Equity Research Analyst",
+      "relatedCertSlugs": ["cfa", "fmva"],
+      "description": "Builds financial models and investment theses on public companies for asset managers, hedge funds, or sell-side research desks.",
+      "medianSalaryUSD": null,
+      "growthOutlook": null,
+      "dataStatus": "placeholder"
+    },
+    {
+      "slug": "risk-analyst",
+      "title": "Risk Analyst",
+      "relatedCertSlugs": ["frm", "cfa"],
+      "description": "Measures and reports on market, credit, or operational risk exposure for a bank, asset manager, or corporate treasury.",
+      "medianSalaryUSD": null,
+      "growthOutlook": null,
+      "dataStatus": "placeholder"
+    },
+    {
+      "slug": "public-accountant",
+      "title": "Public Accountant / Auditor",
+      "relatedCertSlugs": ["cpa", "acca"],
+      "description": "Performs or reviews audits, tax filings, and financial statement preparation, typically at a public accounting firm.",
+      "medianSalaryUSD": null,
+      "growthOutlook": null,
+      "dataStatus": "placeholder"
+    },
+    {
+      "slug": "investment-banking-analyst",
+      "title": "Investment Banking Analyst",
+      "relatedCertSlugs": ["fmva", "cfa"],
+      "description": "Builds financial models, valuation analyses, and pitch materials supporting M&A and capital-raising transactions.",
+      "medianSalaryUSD": null,
+      "growthOutlook": null,
+      "dataStatus": "placeholder"
+    }
+  ]
+}

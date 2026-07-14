@@ -1,0 +1,59 @@
+{
+  "_schema": "Target markets for /countries and /countries/[country]/[slug] localized certification pages.",
+  "countries": [
+    {
+      "code": "us",
+      "name": "United States",
+      "region": "North America",
+      "currency": "USD",
+      "regulatorNotes": "Accounting licensure is state-by-state via State Boards of Accountancy; investment and risk credentials are nationally recognized.",
+      "popularCertSlugs": ["cfa", "cpa", "frm", "fmva"],
+      "dataStatus": "placeholder"
+    },
+    {
+      "code": "ca",
+      "name": "Canada",
+      "region": "North America",
+      "currency": "CAD",
+      "regulatorNotes": "The Chartered Professional Accountant (CPA Canada) designation is the primary domestic accounting credential; CFA and FRM are widely recognized in financial centers such as Toronto.",
+      "popularCertSlugs": ["cfa", "frm", "fmva"],
+      "dataStatus": "placeholder"
+    },
+    {
+      "code": "uk",
+      "name": "United Kingdom",
+      "region": "Europe",
+      "currency": "GBP",
+      "regulatorNotes": "ACCA and ICAEW are the dominant domestic accounting routes; CFA is well established in London's asset-management sector.",
+      "popularCertSlugs": ["acca", "cfa", "frm"],
+      "dataStatus": "placeholder"
+    },
+    {
+      "code": "au",
+      "name": "Australia",
+      "region": "Oceania",
+      "currency": "AUD",
+      "regulatorNotes": "CA ANZ and CPA Australia are the two primary domestic accounting bodies; CFA charterholders are concentrated in Sydney and Melbourne.",
+      "popularCertSlugs": ["cfa", "acca", "frm"],
+      "dataStatus": "placeholder"
+    },
+    {
+      "code": "sg",
+      "name": "Singapore",
+      "region": "Asia-Pacific",
+      "currency": "SGD",
+      "regulatorNotes": "Singapore is a regional wealth-management hub; CFA and FRM both have large local candidate pools, and ACCA is common among Commonwealth-trained accountants.",
+      "popularCertSlugs": ["cfa", "frm", "acca"],
+      "dataStatus": "placeholder"
+    },
+    {
+      "code": "ae",
+      "name": "United Arab Emirates",
+      "region": "Middle East",
+      "currency": "AED",
+      "regulatorNotes": "DIFC and ADGM free zones drive demand for internationally portable credentials such as CFA, FRM, and ACCA over purely domestic licenses.",
+      "popularCertSlugs": ["cfa", "acca", "frm"],
+      "dataStatus": "placeholder"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "_schema": "Explicit related-certification graph, used by the RelatedCertifications component instead of inferring relations at render time.",
+  "relationships": [
+    { "certSlug": "cfa", "relatedSlugs": ["frm", "fmva"] },
+    { "certSlug": "cpa", "relatedSlugs": ["acca"] },
+    { "certSlug": "frm", "relatedSlugs": ["cfa"] },
+    { "certSlug": "acca", "relatedSlugs": ["cpa"] },
+    { "certSlug": "fmva", "relatedSlugs": ["cfa"] }
+  ]
+}
