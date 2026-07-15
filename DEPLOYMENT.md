@@ -71,7 +71,7 @@ connection strings, and no secrets. The one thing worth setting explicitly:
 
 | Variable | Value | Why |
 |---|---|---|
-| `NODE_VERSION` | `20` | Pins Cloudflare's build image to a Node version that matches `.nvmrc` / `package.json engines`. Without this, a future default-Node bump on Cloudflare's side could break the build with no code change on your end. |
+| `NODE_VERSION` | `22` | Wrangler 4.x (this project's deploy tool) requires Node.js **≥22.0.0** — it will refuse to deploy on Node 20 with a clear error. This variable pins Cloudflare's build image to a Node version that matches `.nvmrc` / `package.json engines`. Without it, a future default-Node change on Cloudflare's side could break the build with no code change on your end. |
 
 Set it under **Settings → Variables** for both Production and Preview.
 
@@ -216,7 +216,8 @@ for a hydration error first, not a network request — there isn't one.
 |---|---|---|
 | `"Next.js version X is not supported"` during a build/adapter step | Next.js itself is past end-of-support | Keep Next.js on a version both the Next.js team and OpenNext currently support — this project is pinned to 15.5.20 |
 | Deploy fails expecting `.next/standalone/.next/server/pages-manifest.json`, or otherwise invokes OpenNext at all | No Wrangler config file present, so Wrangler auto-detected "Next.js" and generated its own server-app config | Ensure `wrangler.jsonc` exists at the project root and was committed — its presence alone stops the auto-detection |
-| Build fails immediately | Wrong Node version | Set `NODE_VERSION=20` in Cloudflare env vars |
+| Build fails immediately | Wrong Node version | Set `NODE_VERSION=22` in Cloudflare env vars |
+| `"Wrangler requires at least Node.js v22.0.0"` | Cloudflare's build image is on Node 20 | Set `NODE_VERSION=22` in Cloudflare env vars (Settings → Variables) |
 | Build fails on font fetch | No network access in build env | Use `next/font/local` or allowlist Google Fonts domains |
 | All routes 404 except `/` | Output directory misconfigured | Confirm `wrangler.jsonc`'s `assets.directory` is `./out` |
 | Old content after deploy | Edge cache | Purge cache in Cloudflare dashboard |
@@ -245,9 +246,12 @@ are:
 3. **Build-time network dependencies** (Google Fonts) failing in a restricted CI
    environment — not a risk on Cloudflare's own build infrastructure, but worth
    knowing if you ever move the build elsewhere.
-4. **Stale `NODE_VERSION`** if Cloudflare changes its default Node image in the
-   future — pinned via `.nvmrc` / `package.json engines` / the `NODE_VERSION` env
-   var to prevent silent breakage.
+4. **Wrong Node version.** Wrangler 4.x (this project's deploy tool) hard-requires
+   Node.js ≥22 and will refuse to deploy on Node 20 or earlier, even though Next.js
+   itself only needs ≥18.18 — this actually happened during setup (Cloudflare's
+   build image defaulted to Node 20). Pinned via `.nvmrc`, `package.json engines`,
+   and the `NODE_VERSION=22` Cloudflare env var so all three agree; if a
+   Node-version deploy error ever comes back, check that all three still match.
 
 Everything else — canonical URLs, OpenGraph images, Twitter cards, JSON-LD,
 sitemap/robots, accessibility contrast, unused code — was audited and fixed in

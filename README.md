@@ -124,6 +124,28 @@ field · Sources section with outbound links to the issuing body.
 sidebar, mobile-anchor) so there is zero layout shift once real AdSense units are wired
 in — no AdSense script is loaded in V1, per the brief.
 
+## Prompt #7 addendum: Wrangler's Node.js 22 requirement
+
+After the `wrangler.jsonc` fix (previous section) resolved the OpenNext
+auto-detection issue, deployment hit one more environment mismatch: Wrangler 4.x
+(the deploy tool itself, unrelated to Next.js) hard-requires **Node.js ≥22.0.0**,
+while Cloudflare's build image was defaulting to Node 20.20.2. This is purely a
+deployment-tooling requirement — Next.js 15.5.20 itself only needs Node ≥18.18 — so
+it doesn't reflect anything about the site's own code.
+
+**Fix:** bumped the Node version pin in all three places that need to agree —
+`.nvmrc` (20 → 22), `package.json`'s `engines.node` (`>=18.18.0` → `>=22.0.0`), and
+the `NODE_VERSION` Cloudflare environment variable documented in
+`DEPLOYMENT.md` (20 → 22). Also bumped `@types/node` to the matching 22.x release
+for consistency (this is a type-definitions package only; it doesn't affect the
+runtime, but there's no reason to leave it mismatched). No application code,
+routes, or architecture changed.
+
+**Verified:** full reinstall, typecheck, lint, and production build all re-run
+under Node 22 directly (this sandbox's own Node runtime is 22.22.2), plus another
+`npx wrangler deploy --dry-run` pass to confirm the deploy tool itself now runs
+without complaint under the pinned Node version.
+
 ## Prompt #6 addendum: stopping Cloudflare's silent OpenNext auto-detection
 
 After the Next.js 15 upgrade (previous section), Cloudflare deployment still
