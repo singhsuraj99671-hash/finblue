@@ -124,6 +124,42 @@ field · Sources section with outbound links to the issuing body.
 sidebar, mobile-anchor) so there is zero layout shift once real AdSense units are wired
 in — no AdSense script is loaded in V1, per the brief.
 
+## Prompt #6 addendum: stopping Cloudflare's silent OpenNext auto-detection
+
+After the Next.js 15 upgrade (previous section), Cloudflare deployment still
+failed — now at a different point, expecting `.next/standalone/.next/server/
+pages-manifest.json`, a file this project's static export never produces. This
+was a deployment-tooling issue, not a code issue.
+
+**Audited the repo for the requested items — all absent, confirming the repo
+itself was never the problem:** no `wrangler.json`/`wrangler.toml`, no
+`open-next.config.ts`, no `@opennextjs/cloudflare` or `@cloudflare/next-on-pages`
+package, no deploy scripts invoking either.
+
+**Actual root cause:** Cloudflare's Wrangler CLI auto-detects "this is a Next.js
+project" purely from the presence of `next` in `package.json`, and — **only when
+no Wrangler config file exists at all** — silently generates its own OpenNext
+(server-rendering) configuration and deploys through it, regardless of
+`output: 'export'` in `next.config.mjs`. Wrangler never inspects that setting; it
+only checks whether a config file is already present.
+
+**Fix:** added `wrangler.jsonc` at the project root, explicitly declaring an
+assets-only deployment (`assets.directory: "./out"`, deliberately no `main` Worker
+script, since there's no server code to run). A Wrangler config file's mere
+presence is what stops the auto-detection — Cloudflare now uses this file instead
+of generating its own. Also added `wrangler` as a pinned devDependency
+(matching version) and `deploy`/`preview` npm scripts for local use.
+
+**Verified with `npx wrangler deploy --dry-run`** (no actual deployment,
+zero risk): Wrangler read all 236 files from `out/` and reported `No bindings
+found` — confirming it now treats this as pure static assets, with no mention of
+OpenNext, `.next/standalone`, or any Next.js version check. Re-ran the full
+Prompt #4/#5 QA suite afterward (typecheck, lint, full build, sitemap match,
+internal link audit) to confirm nothing else regressed — see `DEPLOYMENT.md`'s
+"Incident notes" section for the complete writeup, including why Cloudflare no
+longer shows a separate "Pages" vs "Workers" choice in the dashboard (the two
+products were merged) and exactly what to click now.
+
 ## Prompt #5 addendum: Next.js 14 → 15 upgrade (Cloudflare/OpenNext compatibility)
 
 Cloudflare's OpenNext adapter rejected this project with `"Next.js version 14.2.35

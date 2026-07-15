@@ -1,0 +1,23 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // This project builds to a fully static export (see next.config.mjs:
+  // `output: 'export'`). There is no server, no API routes, no middleware,
+  // and therefore no Worker script -- deliberately no "main" field below.
+  //
+  // IMPORTANT: this file's mere existence is what prevents Cloudflare from
+  // auto-detecting "this is a Next.js project" and silently generating its
+  // own OpenNext configuration on your behalf (that auto-detection only
+  // triggers when a project has NO wrangler config file at all). Do not
+  // delete this file, and do not add "main", open-next.config.ts, or the
+  // @opennextjs/cloudflare package unless you deliberately want to switch
+  // this project to server-rendered mode -- see DEPLOYMENT.md.
+  "name": "finblue",
+  "compatibility_date": "2026-07-15",
+  "assets": {
+    // Matches next.config.mjs's static export output directory exactly.
+    "directory": "./out",
+    // Serves our own build-generated out/404.html for unmatched routes,
+    // instead of a generic Cloudflare error page.
+    "not_found_handling": "404-page"
+  }
+}
