@@ -124,6 +124,54 @@ field · Sources section with outbound links to the issuing body.
 sidebar, mobile-anchor) so there is zero layout shift once real AdSense units are wired
 in — no AdSense script is loaded in V1, per the brief.
 
+## Prompt #5 addendum: Next.js 14 → 15 upgrade (Cloudflare/OpenNext compatibility)
+
+Cloudflare's OpenNext adapter rejected this project with `"Next.js version 14.2.35
+is not supported by the Next.js team"` — Next 14 reached end-of-support in Q1 2026.
+Fixed by upgrading to **Next.js 15.5.20** (the latest maintained 15.x release,
+confirmed on both the Next.js team's and OpenNext's current supported-version
+lists — see `DEPLOYMENT.md` for the full explanation, including why this project
+doesn't actually need OpenNext at all given it's a static export).
+
+This was a real migration, not just a version bump — Next 15 made `params` (and
+`searchParams`, `cookies()`, `headers()`) asynchronous, a breaking change for every
+dynamic route in the app:
+
+- `app/certifications/[slug]/page.tsx`
+- `app/categories/[slug]/page.tsx`
+- `app/compare/[slug]/page.tsx`
+- `app/countries/[country]/page.tsx`
+- `app/countries/[country]/[slug]/page.tsx`
+- `app/careers/[slug]/page.tsx`
+
+Each `generateMetadata` and default page export in those files now types `params`
+as `Promise<{...}>` and `await`s it before use, per Next's official migration guide.
+`tsc --noEmit` did **not** catch this on its own (our `params` types were plain
+object literals, not Next's generated `PageProps`, so the compiler had nothing to
+compare against) — it only surfaced as a real build failure via `next build`'s
+internal route-type checking. Also required:
+
+- **React 18 → 19** (Next 15's App Router requires it), with matching `@types/react`
+  / `@types/react-dom` bumped to their 19.x releases.
+- **`next.config.mjs`**: `experimental.typedRoutes` moved to top-level `typedRoutes`
+  (Next 15 stabilized it).
+- **`app/sitemap.ts` and `app/robots.ts`**: both now need an explicit
+  `export const dynamic = 'force-static'` — Next 15 defaults these special metadata
+  routes to dynamic rendering, which is incompatible with `output: 'export'` unless
+  overridden.
+- **`package.json` `overrides`**: added a `postcss` override so Next's own internal
+  copy of postcss (not our direct dependency) also picks up the patched version,
+  closing the last `npm audit` finding — `npm audit` now reports zero vulnerabilities.
+
+**Verified unchanged after the upgrade:** all 61 routes still build and export
+identically; sitemap-to-built-pages still matches exactly; the 1,446-link internal
+link audit still finds zero real broken links; every JSON-LD schema type still
+renders on every route type; canonical URLs, OG/Twitter tags, and rendered page
+content (spot-checked H1 + canonical across every dynamic route type) are byte-for-
+byte the same as before the upgrade; output size is unchanged (4.9 MB); local
+static-server smoke test still returns the correct status codes for every route
+including the 404 case.
+
 ## Prompt #4 addendum: production readiness & Cloudflare Pages
 
 See **`DEPLOYMENT.md`** for the actual deployment steps (GitHub → Cloudflare Pages,

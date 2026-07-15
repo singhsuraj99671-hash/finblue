@@ -43,9 +43,10 @@ function getCerts(cmp: { certSlugs: [string, string] }): [Certification, Certifi
   return [a, b];
 }
 
-export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
-  const cmp = getComparisonBySlug(params.slug);
-  if (!cmp) return buildMetadata({ title: 'Not found', description: 'Comparison not found.', path: `/compare/${params.slug}`, noindex: true });
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const { slug } = await params;
+  const cmp = getComparisonBySlug(slug);
+  if (!cmp) return buildMetadata({ title: 'Not found', description: 'Comparison not found.', path: `/compare/${slug}`, noindex: true });
   const certs = getCerts(cmp);
   const names = certs ? `${certs[0].shortName} vs ${certs[1].shortName}` : cmp.title;
   return buildMetadata({
@@ -56,8 +57,9 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   });
 }
 
-export default function ComparisonPage({ params }: { params: { slug: string } }) {
-  const cmp = getComparisonBySlug(params.slug);
+export default async function ComparisonPage({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
+  const cmp = getComparisonBySlug(slug);
   if (!cmp) notFound();
   const certs = getCerts(cmp);
   if (!certs) notFound();

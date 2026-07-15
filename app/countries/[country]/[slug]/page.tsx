@@ -30,13 +30,14 @@ function getData(countryCode: string, slug: string) {
   return { country, cert };
 }
 
-export function generateMetadata({ params }: { params: { country: string; slug: string } }): Metadata {
-  const data = getData(params.country, params.slug);
+export async function generateMetadata({ params }: { params: Promise<{ country: string; slug: string }> }): Promise<Metadata> {
+  const { country: countryCode, slug } = await params;
+  const data = getData(countryCode, slug);
   if (!data) {
     return buildMetadata({
       title: 'Not found',
       description: 'Certification not found for this country.',
-      path: `/countries/${params.country}/${params.slug}`,
+      path: `/countries/${countryCode}/${slug}`,
       noindex: true,
     });
   }
@@ -49,8 +50,9 @@ export function generateMetadata({ params }: { params: { country: string; slug: 
   });
 }
 
-export default function CountryCertificationPage({ params }: { params: { country: string; slug: string } }) {
-  const data = getData(params.country, params.slug);
+export default async function CountryCertificationPage({ params }: { params: Promise<{ country: string; slug: string }> }) {
+  const { country: countryCode, slug } = await params;
+  const data = getData(countryCode, slug);
   if (!data) notFound();
   const { country, cert } = data;
   const provider = getProviderById(cert.providerId);

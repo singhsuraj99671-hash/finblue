@@ -1,6 +1,9 @@
 import type { MetadataRoute } from 'next';
 import { certifications, categories, countries, comparisons, careers, SITE } from '@/lib/data';
 
+// See app/robots.ts for why this is required under output: 'export' on Next.js 15.
+export const dynamic = 'force-static';
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticPaths = [
     '',

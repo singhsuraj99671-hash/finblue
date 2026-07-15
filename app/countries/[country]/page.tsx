@@ -11,9 +11,10 @@ export function generateStaticParams() {
   return countries.map((c) => ({ country: c.code }));
 }
 
-export function generateMetadata({ params }: { params: { country: string } }): Metadata {
-  const country = getCountryByCode(params.country);
-  if (!country) return buildMetadata({ title: 'Not found', description: 'Country not found.', path: `/countries/${params.country}`, noindex: true });
+export async function generateMetadata({ params }: { params: Promise<{ country: string }> }): Promise<Metadata> {
+  const { country: countryCode } = await params;
+  const country = getCountryByCode(countryCode);
+  if (!country) return buildMetadata({ title: 'Not found', description: 'Country not found.', path: `/countries/${countryCode}`, noindex: true });
   return buildMetadata({
     title: `Finance Certifications in ${country.name}`,
     description: country.regulatorNotes,
@@ -21,8 +22,9 @@ export function generateMetadata({ params }: { params: { country: string } }): M
   });
 }
 
-export default function CountryPage({ params }: { params: { country: string } }) {
-  const country = getCountryByCode(params.country);
+export default async function CountryPage({ params }: { params: Promise<{ country: string }> }) {
+  const { country: countryCode } = await params;
+  const country = getCountryByCode(countryCode);
   if (!country) notFound();
 
   // IMPORTANT: link targets must come from country.popularCertSlugs, not from

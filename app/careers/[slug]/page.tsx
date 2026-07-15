@@ -14,14 +14,16 @@ function getCareer(slug: string) {
   return careers.find((c) => c.slug === slug);
 }
 
-export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
-  const career = getCareer(params.slug);
-  if (!career) return buildMetadata({ title: 'Not found', description: 'Career not found.', path: `/careers/${params.slug}`, noindex: true });
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const { slug } = await params;
+  const career = getCareer(slug);
+  if (!career) return buildMetadata({ title: 'Not found', description: 'Career not found.', path: `/careers/${slug}`, noindex: true });
   return buildMetadata({ title: career.title, description: career.description, path: `/careers/${career.slug}` });
 }
 
-export default function CareerPage({ params }: { params: { slug: string } }) {
-  const career = getCareer(params.slug);
+export default async function CareerPage({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
+  const career = getCareer(slug);
   if (!career) notFound();
 
   const relatedCerts = career.relatedCertSlugs.map((slug) => getCertificationBySlug(slug)).filter((c): c is NonNullable<typeof c> => Boolean(c));

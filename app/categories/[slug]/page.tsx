@@ -10,9 +10,10 @@ export function generateStaticParams() {
   return categories.map((c) => ({ slug: c.slug }));
 }
 
-export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
-  const category = getCategoryBySlug(params.slug);
-  if (!category) return buildMetadata({ title: 'Not found', description: 'Category not found.', path: `/categories/${params.slug}`, noindex: true });
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const { slug } = await params;
+  const category = getCategoryBySlug(slug);
+  if (!category) return buildMetadata({ title: 'Not found', description: 'Category not found.', path: `/categories/${slug}`, noindex: true });
   return buildMetadata({
     title: category.name,
     description: category.shortDescription,
@@ -20,8 +21,9 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   });
 }
 
-export default function CategoryPage({ params }: { params: { slug: string } }) {
-  const category = getCategoryBySlug(params.slug);
+export default async function CategoryPage({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
+  const category = getCategoryBySlug(slug);
   if (!category) notFound();
   const certs = getCertificationsByCategory(category.slug);
 

@@ -90,6 +90,29 @@ After the first deploy, spot-check:
 
 ## Common deployment issues
 
+**"Next.js version X is not supported by the Next.js team" during an OpenNext /
+Cloudflare adapter build step.** This means your Cloudflare project is deploying
+through **`@opennextjs/cloudflare`** (a Workers-based adapter for *server-rendered*
+Next.js apps) rather than as a plain static site. Two things are worth knowing:
+
+1. **This project doesn't need OpenNext at all.** `next.config.mjs` sets
+   `output: 'export'` — the entire site is pre-rendered HTML with zero server
+   code, zero API routes, zero middleware. The correct, simpler deployment path is
+   plain Cloudflare Pages (or a Workers project with a static **assets** binding
+   pointing at `out/`), serving the exported files directly — see "Connect the repo
+   to Cloudflare Pages" above. That path doesn't invoke OpenNext, doesn't care what
+   Next.js version built the HTML, and won't hit this error at all.
+2. **If your pipeline is fixed to go through OpenNext regardless** (e.g. it was
+   scaffolded with `create-cloudflare --framework=next`, or your Cloudflare account
+   defaults new projects to the Workers+OpenNext flow), the fix is simply keeping
+   Next.js on a version OpenNext still supports. This project is pinned to
+   **Next.js 15.5.20** for exactly that reason — OpenNext's compatibility policy
+   tracks the Next.js team's own supported-versions list, which dropped Next 14 in
+   Q1 2026. 15.5.20 is the latest maintained Next 15 release and is on both the
+   Next.js team's and OpenNext's supported list as of this writing. Re-verify
+   against `https://opennext.js.org/cloudflare` before your next upgrade, since
+   that list moves forward over time.
+
 **Build fails with a Google Fonts network error.**
 `app/layout.tsx` loads Source Serif 4, Inter, and IBM Plex Mono via
 `next/font/google`, which fetches font files at build time. Cloudflare's build
@@ -142,6 +165,7 @@ for a hydration error first (see below), not a network request — there isn't o
 
 | Symptom | Likely cause | Fix |
 |---|---|---|
+| `"Next.js version X is not supported"` during an OpenNext/adapter step | Deploying through `@opennextjs/cloudflare` (a Workers/SSR adapter) when this project is a plain static export | Prefer deploying as static Cloudflare Pages (no adapter needed); if OpenNext is required, keep Next.js on a version it still supports |
 | Build fails immediately | Wrong Node version | Set `NODE_VERSION=20` in Cloudflare env vars |
 | Build fails on font fetch | No network access in build env | Use `next/font/local` or allowlist Google Fonts domains |
 | All routes 404 except `/` | Output directory misconfigured | Set build output directory to `out`, not `.next` or `/` |

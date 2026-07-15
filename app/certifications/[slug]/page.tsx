@@ -36,13 +36,14 @@ export function generateStaticParams() {
   return certifications.map((c) => ({ slug: c.slug }));
 }
 
-export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
-  const cert = getCertificationBySlug(params.slug);
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const { slug } = await params;
+  const cert = getCertificationBySlug(slug);
   if (!cert) {
     return buildMetadata({
       title: 'Not found',
       description: 'Certification not found.',
-      path: `/certifications/${params.slug}`,
+      path: `/certifications/${slug}`,
       noindex: true,
     });
   }
@@ -54,8 +55,9 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   });
 }
 
-export default function CertificationPage({ params }: { params: { slug: string } }) {
-  const cert = getCertificationBySlug(params.slug);
+export default async function CertificationPage({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
+  const cert = getCertificationBySlug(slug);
   if (!cert) notFound();
 
   const provider = getProviderById(cert.providerId);
